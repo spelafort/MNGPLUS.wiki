@@ -2,22 +2,22 @@
 [Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
 ***
 # The Basics
-* Developers: Steven Sych 
+* Developers: Steven Sych ([https://spelafort.itch.io/](Itch homepage here))
 * Release: v1 on Monday, December 9, 2019
 * Platforms: WebGL
 * Price: $0.00<br/>
 
 # About the Developer
-Steven Sych is student in the Master's in Design program at Concordia University. He as a research associate at [Technoculture, Art, and Games](https://tag.hexagram.ca/) (TAG) Research Centre, which is part of the Milieux Institute for Arts, Culture, and Technology. His research interests focus on speculative design and self-reflexivity in games, with more recent work exploring notions of softness in relation to the digital.
+Steven Sych is student in the Master's in Design program at Concordia University. He as a research associate at [Technoculture, Art, and Games](https://tag.hexagram.ca/) (TAG) Research Centre. His work focuses on speculative design and self-reflexivity in games, with more recent work exploring notions of softness in relation to the digital.
 
 # Description
 MNG+ presents a series of menus for games that do not exist. 
 
-It is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start and through an aspect of games today that is all but ignored by players (the menu).
+It is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start through the menu.
 
-This is a **work in progress**, with three menus presently completed:<br/>
+Three menus are presently completed:<br/>
 1. **JITTERBUG** explores the unconscious of gaming past, with a look at an impossible interface<br/>
-2. **8 Tons of Oxygen** explores the possibility of exploring the entire story of a game simply through a level selection screen and the novel mechanic of being able to differently subdivide the narrative<br/>
+2. **8 Tons of Oxygen** asks whether or not it is possible to experience the entire story of a game simply through a level selection screen and the novel mechanic of being able to differently subdivide the narrative<br/>
 3. **Empires of Idleness** reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idle as possible<br/>
 
 The working hypothesis of MNG+ is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
@@ -32,7 +32,9 @@ There is no menu for MNG+. This is not a joke. In order to explore the above ima
 ![Idleness](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5d4a14b9fe4cc000019bb69f/1565136499750/Screen+Shot+2019-08-07+at+7.00.29+AM.png?format=1000w)<br/>
 ***
 # History
-MNG+ has been in sporadic development for the past year. At the time I was working full time and facing the frustrations of many solo game developers (too many ideas, too much scope, not enough time and creative energy). I was also finding myself with many mixed feelings about the games I was actually playing. While many of them were undoubtedly brilliant, I was missing the feeling of approaching games a a child, when it seemed so easy to use a game as lever to uncover whole new directions for imagining.
+MNG+ has been in sporadic development for the past year. At the time I was working full time and facing the frustrations of many solo game developers (too many ideas, too much scope, not enough time and creative energy). I was also finding myself with many mixed feelings about the games I was actually playing. While many of them were brilliant, I found myself missing the feeling of approaching games a a child, when it seemed so easy to use a game as lever for one's imagination.
+
+Cutting out the middleman, I asked myself: what would games be if they were only imaginary?
 
 # Technology
 ***
