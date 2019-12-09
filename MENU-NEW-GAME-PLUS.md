@@ -28,6 +28,9 @@ The working hypothesis is that menu items can be so expressive that the game its
 
 # Images
 ***
+![JITTERBUG](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23af8321c67ce38ac06486/1545842570581/Screen+Shot+2018-12-26+at+9.42.19+AM.png?format=1000w)<br/>
+![8TOO](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23ace48a922dd42002ab69/1565136499755/Screen+Shot+2018-12-26+at+8.33.35+AM.png?format=1000w)<br/>
+![Idleness](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5d4a14b9fe4cc000019bb69f/1565136499750/Screen+Shot+2019-08-07+at+7.00.29+AM.png?format=1000w)<br/>
 
 # History
 ***
