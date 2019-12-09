@@ -1,5 +1,5 @@
 # **Press Kit**: MENU NEW GAME PLUS (MNG+)
-([Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus))
+[Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
 ***
 # The Basics
 * Developers: Steven Sych 
@@ -16,11 +16,11 @@ MNG+ presents a series of menus for games that do not exist.
 It is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start and through an aspect of games today that is all but ignored by players (the menu).
 
 This is a **work in progress**, with three menus presently completed:<br/>
-1. JITTERBUG explores the unconscious of gaming past, with a look at an impossible interface<br/>
-2. 8 Tons of Oxygen explores the possibility of exploring the entire story of a game simply through a level selection screen and the novel mechanic of being able to differently subdivide the narrative<br/>
-3. Empires of Idleness reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idle as possible<br/>
+1. **JITTERBUG** explores the unconscious of gaming past, with a look at an impossible interface<br/>
+2. **8 Tons of Oxygen** explores the possibility of exploring the entire story of a game simply through a level selection screen and the novel mechanic of being able to differently subdivide the narrative<br/>
+3. **Empires of Idleness** reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idle as possible<br/>
 
-The working hypothesis is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
+The working hypothesis of MNG+ is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
 
 #Playing MNG+
 There is no menu for MNG+. This is not a joke. In order to explore the above imaginary games through _their_ menus, you must simply click the 'new game' button. MNG+ will take you quite literally and give you a whole new game.
@@ -32,9 +32,7 @@ There is no menu for MNG+. This is not a joke. In order to explore the above ima
 ![Idleness](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5d4a14b9fe4cc000019bb69f/1565136499750/Screen+Shot+2019-08-07+at+7.00.29+AM.png?format=1000w)<br/>
 ***
 # History
-MNG+ has been in sporadic development for the past year. At the time I was working full time and facing the frustrations of many solo game developers (too many ideas, too much scope, not enough time and creative energy). I was also finding myself with many mixed feelings about the games I was actually playing. While many of them were undoubtedly brilliant, I was missing the feeling of approaching games a a child, when it seemed so easy to use a game as an imagination springboard. I think many of us experience when we're young only to watch it disappear.
-
-So I decided to try to cut out the middleman. Here, games _become_ imagination.<br/>
+MNG+ has been in sporadic development for the past year. At the time I was working full time and facing the frustrations of many solo game developers (too many ideas, too much scope, not enough time and creative energy). I was also finding myself with many mixed feelings about the games I was actually playing. While many of them were undoubtedly brilliant, I was missing the feeling of approaching games a a child, when it seemed so easy to use a game as lever to uncover whole new directions for imagining.
 
 # Technology
 ***
