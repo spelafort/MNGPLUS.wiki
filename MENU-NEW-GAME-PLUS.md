@@ -1,15 +1,15 @@
-#Press Kit: MENU NEW GAME PLUS (MNG+)
+# **Press Kit**: MENU NEW GAME PLUS (MNG+)
 ***
 Experience MNG+@ Itch.io
 
-#The Basics
+# The Basics
 ***
 Developers: Steven Sych
 Release: Monday, December 9, 2019
 Platforms: WebGL
 Price: $0.00
 
-#About the Developer
+# About the Developer
 ***
 Steven Sych is student in the Master's in Design program at Concordia University. He as a research associate at [Technoculture, Art, and Games](https://tag.hexagram.ca/) (TAG) Research Centre, which is part of the Milieux Institute for Arts, Culture, and Technology. His research interests focus on speculative design and self-reflexivity in games, with more recent work exploring notions of softness in relation to the digital.
 
