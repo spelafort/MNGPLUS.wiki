@@ -1,20 +1,16 @@
 # **Press Kit**: MENU NEW GAME PLUS (MNG+)
+[https://spelafort.itch.io/menu-new-game-plus](Experience MNG+@ Itch.io)<br/>
 ***
-Experience MNG+@ Itch.io<br/>
-
 # The Basics
-***
-* Developers: Steven Sych
+* Developers: Steven Sych 
 * Release: v1 on Monday, December 9, 2019
 * Platforms: WebGL
 * Price: $0.00<br/>
 
 # About the Developer
-***
 Steven Sych is student in the Master's in Design program at Concordia University. He as a research associate at [Technoculture, Art, and Games](https://tag.hexagram.ca/) (TAG) Research Centre, which is part of the Milieux Institute for Arts, Culture, and Technology. His research interests focus on speculative design and self-reflexivity in games, with more recent work exploring notions of softness in relation to the digital.
 
 # Description
-***
 MNG+ presents a series of menus for games that do not exist. 
 
 It is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start and through an aspect of games today that is all but ignored by players (the menu).
@@ -25,25 +21,23 @@ This is a **work in progress**, with three menus presently completed:<br/>
 3. Empires of Idleness reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idle as possible<br/>
 
 The working hypothesis is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
-
-# Images
 ***
+# Images
 ![JITTERBUG](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23af8321c67ce38ac06486/1545842570581/Screen+Shot+2018-12-26+at+9.42.19+AM.png?format=1000w)<br/>
 ![8TOO](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23ace48a922dd42002ab69/1565136499755/Screen+Shot+2018-12-26+at+8.33.35+AM.png?format=1000w)<br/>
 ![Idleness](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5d4a14b9fe4cc000019bb69f/1565136499750/Screen+Shot+2019-08-07+at+7.00.29+AM.png?format=1000w)<br/>
-
-# History
 ***
+# History
 MNG+ has been in sporadic development for the past year. At the time I was working full time and facing the frustrations of many solo game developers (too many ideas, too much scope, not enough time and creative energy). I was also finding myself with many mixed feelings about the games I was actually playing. While many of them were undoubtedly brilliant, I was missing the feeling of approaching games a a child, when it seemed so easy to use a game as an imagination springboard. I think many of us experience when we're young only to watch it disappear.
 
-So I decided to try to cut out the middleman. Here, games _become_ imagination.
+So I decided to try to cut out the middleman. Here, games _become_ imagination.<br/>
 
 # Technology
 ***
 Made with Unity3D, Blender, and Logic pro X
 
-# Credits
 ***
+# Credits
 Includes music by Eric Schafenacker and Steven Sych<br/>
 
 As I was working alone, I borrowed when I could from the Unity asset store. Thanks to all the creators posting work for free!<br/>
