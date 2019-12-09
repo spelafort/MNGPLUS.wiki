@@ -16,9 +16,9 @@ MNG+ presents a series of menus for games that do not exist.
 It is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start through the menu.
 
 Three menus are presently completed:<br/>
-1. **JITTERBUG** explores the unconscious of gaming past, with a look at an impossible interface<br/>
+1. **JITTERBUG** explores an impossible interface<br/>
 2. **8 Tons of Oxygen** asks whether or not it is possible to experience the entire story of a game simply through a level selection screen and the novel mechanic of being able to differently subdivide the narrative<br/>
-3. **Empires of Idleness** reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idle as possible<br/>
+3. **Empires of Idleness** reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idLe as possible <br/>
 
 The working hypothesis of MNG+ is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
 
