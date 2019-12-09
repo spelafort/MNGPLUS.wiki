@@ -21,6 +21,10 @@ This is a **work in progress**, with three menus presently completed:<br/>
 3. Empires of Idleness reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idle as possible<br/>
 
 The working hypothesis is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
+
+#Playing MNG+
+There is no menu for MNG+. This is not a joke. In order to explore the above imaginary games through _their_ menus, you must simply click the 'new game' button. MNG+ will take you quite literally and give you a whole new game.
+
 ***
 # Images
 ![JITTERBUG](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23af8321c67ce38ac06486/1545842570581/Screen+Shot+2018-12-26+at+9.42.19+AM.png?format=1000w)<br/>
