@@ -1,5 +1,5 @@
 # **Press Kit**: MENU NEW GAME PLUS (MNG+)
-[Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
+* [Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
 ***
 # The Basics
 * Developers: Steven Sych ([https://spelafort.itch.io/](Itch homepage here))
