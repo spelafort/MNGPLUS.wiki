@@ -22,7 +22,7 @@ Three menus are presently completed:<br/>
 
 The working hypothesis of MNG+ is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
 
-#Playing MNG+
+# Playing MNG+
 There is no menu for MNG+. This is not a joke. In order to explore the above imaginary games through _their_ menus, you must simply click the 'new game' button. MNG+ will take you quite literally and give you a whole new game.
 
 ***
