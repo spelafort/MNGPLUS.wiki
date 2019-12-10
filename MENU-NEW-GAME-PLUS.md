@@ -8,7 +8,7 @@
 * Price: $0.00<br/>
 
 # About the Developer
-Steven Sych is student in the Master's in Design program at Concordia University. He as a research associate at [Technoculture, Art, and Games](https://tag.hexagram.ca/) (TAG) Research Centre. His work focuses on speculative design and self-reflexivity in games, with more recent work exploring notions of softness in relation to the digital.
+Steven Sych (he/him) is student in the Master's in Design program at Concordia University. He as a research associate at [Technoculture, Art, and Games](https://tag.hexagram.ca/) (TAG) Research Centre. His work focuses on speculative design and self-reflexivity in games, with more recent work exploring notions of softness in relation to the digital.
 
 # Description
 MNG+ presents a series of menus for games that do not exist. 
