@@ -3,7 +3,7 @@
 ***
 # The Basics
 * Developers: Steven Sych
-* Release: v1 on Monday, December 9, 2019
+* Release: v0.1 on Monday, December 9, 2019
 * Platforms: WebGL
 * Price: $0.00<br/>
 
@@ -15,7 +15,7 @@ MNG+ presents a series of menus for games that do not exist.
 
 It is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start through the menu.
 
-Three menus are presently completed, and each explore a different aspect of main menus:<br/>
+**This is an alpha release, a work in progress**. Three menus are presently completed, and each explore a different aspect of main menus:<br/>
 1. **JITTERBUG** explores the 'how to play' mini-tutorial, and an impossible interface<br/>
 2. **8 Tons of Oxygen** explores the level select screen. It asks whether or not it is possible to experience the entire story of a game simply through a level selection screen and the novel mechanic of being able to differently subdivide the narrative<br/>
 3. **Empires of Idleness** looks at the ability to generate a starting world (a la Civilization). It reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idLe as possible <br/>
@@ -38,7 +38,7 @@ Cutting out the middleman, I asked myself: what would games be if they were only
 
 The main menu was a perfect starting point to raise these questions. It's the most ignored and ignorable aspect of our playful experiences, but also a part of games that contains a kernel of the whole.
 
-For the structure, I envisioned having a whole bunch of these things without any hierarchy between them. I imagined something between Borges' library of Babel and [https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_and_the_Island_of_Misfit_Toys](the island of misfit toys)-- but the quantity isn't quite there yet.
+For the structure, I debated for quite a while about whether or not to make a main menu for my main menus. Eventually I decided on just having a whole bunch of these things without any hierarchy between them, something between Borges' library of Babel and a trip to the [island of misfit toys](https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_and_the_Island_of_Misfit_Toys).
 
 MENU NEW GAME PLUS, the name is a play on this: a rehabilitation of the menu (as game), and also a nod to the repetitive structure of the [new game plus mode](https://en.wikipedia.org/wiki/New_Game_Plus#:~:targetText=A%20New%20Game%20Plus%20(or,gained%20in%20the%20first%20playthrough.) as a completion that begins immediately over again.
 
