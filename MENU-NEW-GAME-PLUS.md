@@ -32,9 +32,15 @@ There is no menu for MNG+. This is not a joke. In order to explore the above ima
 ![Idleness](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5d4a14b9fe4cc000019bb69f/1565136499750/Screen+Shot+2019-08-07+at+7.00.29+AM.png?format=1000w)<br/>
 ***
 # History
-MNG+ has been in sporadic development for the past year. At the time I was working full time and facing the frustrations of many solo game developers (too many ideas, too much scope, not enough time and creative energy). I was also finding myself with many mixed feelings about the games I was actually playing. While many of them were brilliant, I found myself missing the feeling of approaching games a a child, when it seemed so easy to use a game as lever for one's imagination.
+MNG+ has been in sporadic development for the past year. At the time I was working full time and facing the frustrations of many solo game developers (too many ideas, too much scope, not enough time and creative energy). I was also finding myself with many mixed feelings about the games I was actually playing. While many of them were brilliant, I found myself missing the feeling of approaching games a a child (a time when it seems so easy to use a game as lever for one's imagination).
 
-Cutting out the middleman, I asked myself: what would games be if they were only imaginary?
+Cutting out the middleman, I asked myself: what would games be if they were only imaginary? Am I attached to playing games, or am I attached to the idea of them?
+
+The main menu was a perfect starting point to raise these questions. It's the most ignored and ignorable aspect of our playful experiences, but also a part of games that contains a kernel of the whole.
+
+For the structure, I envisioned having a whole bunch of these things without any hierarchy between them. I imagined something between Borges' library of Babel and [https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_and_the_Island_of_Misfit_Toys](the island of misfit toys)-- but the quantity isn't quite there yet.
+
+MENU NEW GAME PLUS, the name is a play on this: a rehabilitation of the menu (as game), and also a nod to the repetitive structure of the [new game plus mode](https://en.wikipedia.org/wiki/New_Game_Plus#:~:targetText=A%20New%20Game%20Plus%20(or,gained%20in%20the%20first%20playthrough.) as a completion that begins immediately over again.
 
 # Technology
 ***
