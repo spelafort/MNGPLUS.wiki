@@ -1,6 +1,5 @@
 # **Press Kit**: MENU NEW GAME PLUS (MNG+)
 * [Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
-***
 # The Basics
 * Developers: Steven Sych
 * Release: v0.1 on Monday, December 9, 2019
@@ -25,12 +24,11 @@ The working hypothesis of MNG+ is that menu items can be so expressive that the 
 # Playing MNG+
 There is no menu for MNG+. This is not a joke. In order to explore the above imaginary games through _their_ menus, you must simply click the 'new game' button. MNG+ will take you quite literally and give you a whole new game.
 
-***
 # Images
 ![JITTERBUG](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23af8321c67ce38ac06486/1545842570581/Screen+Shot+2018-12-26+at+9.42.19+AM.png?format=1000w)<br/>
 ![8TOO](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23ace48a922dd42002ab69/1565136499755/Screen+Shot+2018-12-26+at+8.33.35+AM.png?format=1000w)<br/>
 ![Idleness](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5d4a14b9fe4cc000019bb69f/1565136499750/Screen+Shot+2019-08-07+at+7.00.29+AM.png?format=1000w)<br/>
-***
+
 # History
 _“The universe (which others call the Library) is composed of an indefinite, perhaps infinite number of hexagonal galleries.”_
 ― Jorge Luis Borges, _The Library of Babel_<br/>
@@ -46,7 +44,6 @@ For the structure, I debated for quite a while about whether or not to make a ma
 MENU NEW GAME PLUS's name is a play on this: a rehabilitation of the menu (as game), and also a nod to the repetitive structure of the [new game plus mode](https://en.wikipedia.org/wiki/New_Game_Plus) as a completion that begins immediately over again.
 
 # Technology
-***
 Made with Unity3D, Blender, and Logic pro X
 
 ***
