@@ -48,9 +48,7 @@ Made with Unity3D, Blender, and Logic pro X
 
 ***
 # Credits
-Includes music by Eric Schafenacker and Steven Sych<br/>
-
-Thanks to all the creators posting work for free!<br/>
+Includes music by [Mt. Garnet](https://mtgarnet.bandcamp.com/) and Steven Sych<br/>
 
 Some icons from:<br/>
 * Pixel Art Essential collection (https://thenounproject.com/back1design1/collection/pixel-art-essential/)
