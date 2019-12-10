@@ -61,7 +61,7 @@ Some models from:<br/>
 * [Free space ships](https://assetstore.unity.com/packages/3d/free-space-ships-37562)
 * [Low poly skull](https://assetstore.unity.com/packages/3d/characters/low-poly-skull-111786)
 * [Asteroids pack](https://assetstore.unity.com/packages/3d/environments/asteroids-pack-84988)
-* [SF ATM] (https://assetstore.unity.com/packages/3d/environments/sci-fi/atm-95057)
+* [SF ATM](https://assetstore.unity.com/packages/3d/environments/sci-fi/atm-95057)
 * [Cartoon spaceship](https://assetstore.unity.com/packages/3d/galactic-heroes-cartoon-spaceship-70188)
 * [Simplistic low poly nature](https://assetstore.unity.com/packages/3d/environments/simplistic-low-poly-nature-93894)<br/>
 
