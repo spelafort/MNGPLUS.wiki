@@ -40,7 +40,7 @@ The main menu was a perfect starting point to raise these questions. It's the mo
 
 For the structure, I debated for quite a while about whether or not to make a main menu for my main menus. Eventually I decided on just having a whole bunch of these things without any hierarchy between them, something between Borges' library of Babel and a trip to the [island of misfit toys](https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_and_the_Island_of_Misfit_Toys).
 
-MENU NEW GAME PLUS, the name is a play on this: a rehabilitation of the menu (as game), and also a nod to the repetitive structure of the [new game plus mode](https://en.wikipedia.org/wiki/New_Game_Plus#:~:targetText=A%20New%20Game%20Plus%20(or,gained%20in%20the%20first%20playthrough.) as a completion that begins immediately over again.
+MENU NEW GAME PLUS, the name is a play on this: a rehabilitation of the menu (as game), and also a nod to the repetitive structure of the [new game plus mode](https://en.wikipedia.org/wiki/New_Game_Plus) as a completion that begins immediately over again.
 
 # Technology
 ***
@@ -50,15 +50,15 @@ Made with Unity3D, Blender, and Logic pro X
 # Credits
 Includes music by Eric Schafenacker and Steven Sych<br/>
 
-As I was working alone, I borrowed when I could from the Unity asset store. Thanks to all the creators posting work for free!<br/>
+Thanks to all the creators posting work for free!<br/>
 
-Icons from:<br/>
+Some icons from:<br/>
 * Pixel Art Essential collection (https://thenounproject.com/back1design1/collection/pixel-art-essential/)
 * Pixel Icons (https://thenounproject.com/dil33pm/collection/pixel-icons/)
 * Dileep M (https://thenounproject.com/dil33pm/)
 * Henrik Lund Mikkelsen (https://thenounproject.com/henriklundmikkelsen/)
 
-Models from:<br/>
+Some models from:<br/>
 * SF Scout Drone (https://assetstore.unity.com/packages/3d/vehicles/space/sci-fi-scout-drone-54334)
 * Free space ships (https://assetstore.unity.com/packages/3d/free-space-ships-37562)
 * Low poly skull (https://assetstore.unity.com/packages/3d/characters/low-poly-skull-111786)
