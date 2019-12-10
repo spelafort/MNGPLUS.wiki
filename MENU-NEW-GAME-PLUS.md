@@ -2,7 +2,7 @@
 * [Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
 ***
 # The Basics
-* Developers: Steven Sych ([https://spelafort.itch.io/](Itch homepage here))
+* Developers: Steven Sych
 * Release: v1 on Monday, December 9, 2019
 * Platforms: WebGL
 * Price: $0.00<br/>
