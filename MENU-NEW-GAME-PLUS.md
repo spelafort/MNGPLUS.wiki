@@ -18,7 +18,7 @@ It is an exploration of what goes into games, what makes them up in terms of the
 **This is an alpha release, a work in progress**. Three menus are presently completed, and each explore a different aspect of main menus:<br/>
 1. **JITTERBUG** explores the 'how to play' mini-tutorial, and an impossible interface<br/>
 2. **8 Tons of Oxygen** explores the level select screen. It asks whether or not it is possible to experience the entire story of a game simply through a level selection screen and the novel mechanic of being able to differently subdivide the narrative<br/>
-3. **Empires of Idleness** looks at the ability to generate a starting world (a la Civilization). It reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming as idLe as possible <br/>
+3. **Empires of Idleness** looks at the ability to generate a starting world (a la Civilization). It reimagines the 4X genre in non productive terms: rather than being asked to eXplore, eXpand, eXploit, and eXterminate, players are tasked with becoming Lazy, Listless, idLe, Languorous (4L) <br/>
 
 The working hypothesis of MNG+ is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
 
