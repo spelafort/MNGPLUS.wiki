@@ -4,7 +4,7 @@
 # The Basics
 * Developers: Steven Sych
 * Release: v0.1 on Monday, December 9, 2019
-* Platforms: WebGL
+* Platforms: WebGL, Mac, Windows
 * Price: $0.00<br/>
 
 # About the Developer
