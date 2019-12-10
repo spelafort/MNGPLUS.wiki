@@ -32,15 +32,18 @@ There is no menu for MNG+. This is not a joke. In order to explore the above ima
 ![Idleness](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5d4a14b9fe4cc000019bb69f/1565136499750/Screen+Shot+2019-08-07+at+7.00.29+AM.png?format=1000w)<br/>
 ***
 # History
+_“The universe (which others call the Library) is composed of an indefinite, perhaps infinite number of hexagonal galleries.”_
+― Jorge Luis Borges, _The Library of Babel_<br/>
+
 MNG+ has been in sporadic development for the past year. At the time I was working full time and facing the frustrations of many solo game developers (too many ideas, too much scope, not enough time and creative energy). I was also finding myself with many mixed feelings about the games I was actually playing. While many of them were brilliant, I found myself missing the feeling of approaching games a a child (a time when it seems so easy to use a game as lever for one's imagination).
 
-Cutting out the middleman, I asked myself: what would games be if they were only imaginary? Am I attached to playing games, or am I attached to the idea of them?
+I asked myself: what would games be if they were _only_ imaginary? Am I still attached to playing games, or am I attached to the idea of them?
 
-The main menu was a perfect starting point to raise these questions. It's the most ignored and ignorable aspect of our playful experiences, but also a part of games that contains a kernel of the whole.
+The main menu was a perfect starting point to raise these questions. It's the most ignored and ignorable aspect of our playful experiences, but also a part of games that contains a kernel of the whole. We can think (for instance) of the ‘control’ options as a convenience, a way for the player to be able to modify and personalize a control scheme to their specifications; yet a a control option screen, taken as a whole, is also something much more, namely a sort of orderly list of all the interactive possibilities that can be explored by the player, and these can be seen before even starting the game.
 
-For the structure, I debated for quite a while about whether or not to make a main menu for my main menus. Eventually I decided on just having a whole bunch of these things without any hierarchy between them, something between Borges' library of Babel and a trip to the [island of misfit toys](https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_and_the_Island_of_Misfit_Toys).
+For the structure, I debated for quite a while about whether or not to make a main menu for my main menus. Eventually I decided on just having a whole bunch of menus overlapping without any hierarchy between them, something between Borges' library of Babel and a trip to the [island of misfit toys](https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_and_the_Island_of_Misfit_Toys).
 
-MENU NEW GAME PLUS, the name is a play on this: a rehabilitation of the menu (as game), and also a nod to the repetitive structure of the [new game plus mode](https://en.wikipedia.org/wiki/New_Game_Plus) as a completion that begins immediately over again.
+MENU NEW GAME PLUS's name is a play on this: a rehabilitation of the menu (as game), and also a nod to the repetitive structure of the [new game plus mode](https://en.wikipedia.org/wiki/New_Game_Plus) as a completion that begins immediately over again.
 
 # Technology
 ***
