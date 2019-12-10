@@ -51,19 +51,19 @@ Made with Unity3D, Blender, and Logic pro X
 Includes music by [Mt. Garnet](https://mtgarnet.bandcamp.com/) and Steven Sych<br/>
 
 Some icons from:<br/>
-* Pixel Art Essential collection (https://thenounproject.com/back1design1/collection/pixel-art-essential/)
-* Pixel Icons (https://thenounproject.com/dil33pm/collection/pixel-icons/)
-* Dileep M (https://thenounproject.com/dil33pm/)
-* Henrik Lund Mikkelsen (https://thenounproject.com/henriklundmikkelsen/)
+* [Pixel Art Essential collection](https://thenounproject.com/back1design1/collection/pixel-art-essential/)
+* [Pixel Icons](https://thenounproject.com/dil33pm/collection/pixel-icons/)
+* [Dileep M](https://thenounproject.com/dil33pm/)
+* [Henrik Lund Mikkelsen](https://thenounproject.com/henriklundmikkelsen/)
 
 Some models from:<br/>
-* SF Scout Drone (https://assetstore.unity.com/packages/3d/vehicles/space/sci-fi-scout-drone-54334)
-* Free space ships (https://assetstore.unity.com/packages/3d/free-space-ships-37562)
-* Low poly skull (https://assetstore.unity.com/packages/3d/characters/low-poly-skull-111786)
-* Asteroids pack (https://assetstore.unity.com/packages/3d/environments/asteroids-pack-84988)
-* SF ATM (https://assetstore.unity.com/packages/3d/environments/sci-fi/atm-95057)
-* Cartoon spaceship (https://assetstore.unity.com/packages/3d/galactic-heroes-cartoon-spaceship-70188)
-* Simplistic low poly nature (https://assetstore.unity.com/packages/3d/environments/simplistic-low-poly-nature-93894)<br/>
+* [SF Scout Drone](https://assetstore.unity.com/packages/3d/vehicles/space/sci-fi-scout-drone-54334)
+* [Free space ships](https://assetstore.unity.com/packages/3d/free-space-ships-37562)
+* [Low poly skull](https://assetstore.unity.com/packages/3d/characters/low-poly-skull-111786)
+* [Asteroids pack](https://assetstore.unity.com/packages/3d/environments/asteroids-pack-84988)
+* [SF ATM] (https://assetstore.unity.com/packages/3d/environments/sci-fi/atm-95057)
+* [Cartoon spaceship](https://assetstore.unity.com/packages/3d/galactic-heroes-cartoon-spaceship-70188)
+* [Simplistic low poly nature](https://assetstore.unity.com/packages/3d/environments/simplistic-low-poly-nature-93894)<br/>
 
 All other coding, modelling, scripting, sound design by Steven Sych
 
