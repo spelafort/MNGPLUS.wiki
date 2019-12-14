@@ -15,8 +15,6 @@ Main menus are traditionally the first thing players see when they start a video
 
 MNG+ is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start through the menu.
 
-MNG+ is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start through the menu.
-
 **This is an alpha release, a work in progress.** Three menus are presently completed, and each explores a different aspect of main menus:
 
 1. **JITTERBUG** explores the 'how to play' mini-tutorial, and an impossible interface and a technicolor bug<br/>
