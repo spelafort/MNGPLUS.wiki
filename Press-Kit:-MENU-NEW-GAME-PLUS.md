@@ -1,5 +1,5 @@
-## [Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
-# The Basics
+### [Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
+## The Basics
 * Developers: Steven Sych
 * Release: v0.1 on Monday, December 9, 2019
 * Platforms: WebGL, Mac, Windows
