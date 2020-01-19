@@ -1,3 +1,4 @@
+# _**MNG+ presents a series of main menus for games that do not exist.**_
 ### [Experience MNG+@Itch.io](https://spelafort.itch.io/menu-new-game-plus)
 ## The Basics
 * Developers: Steven Sych
@@ -9,8 +10,6 @@
 Steven Sych (he/him) is a research associate at [Technoculture, Art, and Games](https://tag.hexagram.ca/) (TAG) Research Centre. His work focuses on speculative design and self-reflexivity in games, with more recent work exploring notions of softness in relation to the digital.
 
 ## Description
-# _**MNG+ presents a series of main menus for games that do not exist.**_
-
 Main menus are traditionally the first thing players see when they start a video game. They are user interfaces (usually buttons, sliders, toggles, and so on) that allow players to enter the game or to use other features within the project (changing options etc.); yet menus are also expressive of the entire game through these very same potential inputs.  By critically making menus, new game possibilities can thus be concretely imagined and explored.
 
 MNG+ is an exploration of what goes into games, what makes them up in terms of their pieces and design decisions, and how these pieces come to be presented-- intentionally or unintentionally-- right at the start through the menu.
