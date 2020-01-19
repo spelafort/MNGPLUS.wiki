@@ -5,10 +5,10 @@
 * Platforms: WebGL, Mac, Windows
 * Price: $0.00<br/>
 
-# About the Developer
+## About the Developer
 Steven Sych (he/him) is a research associate at [Technoculture, Art, and Games](https://tag.hexagram.ca/) (TAG) Research Centre. His work focuses on speculative design and self-reflexivity in games, with more recent work exploring notions of softness in relation to the digital.
 
-# Description
+## Description
 # _**MNG+ presents a series of main menus for games that do not exist.**_
 
 Main menus are traditionally the first thing players see when they start a video game. They are user interfaces (usually buttons, sliders, toggles, and so on) that allow players to enter the game or to use other features within the project (changing options etc.); yet menus are also expressive of the entire game through these very same potential inputs.  By critically making menus, new game possibilities can thus be concretely imagined and explored.
@@ -23,15 +23,15 @@ MNG+ is an exploration of what goes into games, what makes them up in terms of t
 
 The working hypothesis of MNG+ is that menu items can be so expressive that the game itself _does not need to exist_ for it to do operate on our imaginations.<br/>
 
-# Playing MNG+
+## Playing MNG+
 There is no menu for MNG+. In order to explore the above imaginary games through their menus, you must simply click the 'new game' button. MNG+ will take you quite literally and give you a whole new game.
 
-# Images
+## Images
 ![JITTERBUG](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23af8321c67ce38ac06486/1545842570581/Screen+Shot+2018-12-26+at+9.42.19+AM.png?format=1000w)<br/>
 ![8TOO](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5c23ace48a922dd42002ab69/1565136499755/Screen+Shot+2018-12-26+at+8.33.35+AM.png?format=1000w)<br/>
 ![Idleness](https://static1.squarespace.com/static/56b8f9492fe13108a3e06e80/5c184e3440ec9a75395f1ec3/5d4a14b9fe4cc000019bb69f/1565136499750/Screen+Shot+2019-08-07+at+7.00.29+AM.png?format=1000w)<br/>
 
-# History
+## History
 _“The universe (which others call the Library) is composed of an indefinite, perhaps infinite number of hexagonal galleries.”_
 ― Jorge Luis Borges, _The Library of Babel_<br/>
 
@@ -44,11 +44,11 @@ For the structure, I debated for quite a while about whether or not to make a ma
 
 MENU NEW GAME PLUS's name is a play on this: a rehabilitation of the menu (as game), and also a nod to the repetitive structure of the [new game plus mode](https://en.wikipedia.org/wiki/New_Game_Plus) as a completion that begins immediately over again.
 
-# Technology
+## Technology
 Made with Unity3D, Blender, and Logic pro X
 
 ***
-# Credits
+## Credits
 Includes music by [Mt. Garnet](https://mtgarnet.bandcamp.com/) and Steven Sych<br/>
 
 Some icons from:<br/>
